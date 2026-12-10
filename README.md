@@ -1,7 +1,7 @@
 💫 About Me:
 Hi 👋, I’m Mohini Daf
 
-🎓 3rd Year B.Tech Computer Science Student
+🎓 4th Year B.Tech Computer Science Student
 💻 Aspiring Full Stack Developer
 🤖 Learning Generative AI & Data Structures
 🚀 Passionate about building projects and solving problems
